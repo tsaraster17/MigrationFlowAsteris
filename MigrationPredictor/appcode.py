@@ -1,9 +1,3 @@
-# migration_app_final_stack_dynamic_fixed_gui.py
-# Full integrated stacked migration predictor + dynamic macro↔migration coupling + Dash UI
-# Save and run: python migration_app_final_stack_dynamic_fixed_gui.py
-# Requirements:
-# pip install pandas numpy scikit-learn xgboost lightgbm plotly dash pycountry
-
 import os
 import math
 import pickle
@@ -746,3 +740,4 @@ if __name__ == "__main__":
         app.run_server(debug=True, port=8050)
     except Exception:
         app.run(debug=True)
+
